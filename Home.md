@@ -28,7 +28,7 @@ for (int i = 0; i < filas; i++){
             cout << "Elemento " << "[" << i + 1 << "]" << "[" << j + 1 << "]:";
             cin >> matriz[i][j];
         }
-        cout << "\n";
+     }  cout << "\n";
 ```
 
 # Distribución del programa
