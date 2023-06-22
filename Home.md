@@ -42,4 +42,4 @@ void multiplicacion_escalar();
 void determinante2x2();
 ```
 # Nomenclatura de programacion aplicada
-* Snake_case
+* camelCase
